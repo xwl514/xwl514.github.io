@@ -5,7 +5,7 @@
         <ul class="visible-links">
           <!--<li><div style="width: 270px;"></div></li>  Adds a space before the first link --> 
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}" target="_self">{{ link.title }}</a></li>
           {% endfor %}
         </ul>
       </nav>
