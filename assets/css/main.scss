@@ -107,3 +107,25 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+/* Keep every section link reachable on narrow screens. */
+@media (max-width: 600px) {
+  #site-nav .visible-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+  }
+
+  #site-nav .visible-links li {
+    display: block;
+  }
+
+  #site-nav .visible-links a {
+    margin: 0;
+  }
+
+  h1:before, .anchor:before {
+    height: 5em;
+    margin-top: -5em;
+  }
+}

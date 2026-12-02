@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">Heavy-oil injection–production lag prediction</title>
+  <desc id="desc">A method summary based on slide 4 of the P414 competition presentation. Seven multi-scale lag spectra and quality features from historical dynamics are combined with frozen label history. Each query is represented by 46 candidate lags, processed by five binary LightGBM models with fixed-weight fusion, and assigned an integer lag from 0 to 45 days by minimizing expected proxy risk. Evaluation covers future dates, unseen well groups, and reproducible inference. The output is an empirical response lag, not a causal connectivity estimate.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7d8ca4" />
+    </marker>
+    </defs>
+  <rect x="1" y="1" width="1198" height="638" rx="18" fill="#fbfcfe" stroke="#dfe6ee" stroke-width="2" />
+  <text x="35" y="40" font-size="20" font-weight="700" letter-spacing="1.4" fill="#237c88" font-family="Arial, Helvetica, sans-serif">HEAVY-OIL INJECTION–PRODUCTION ANALYSIS</text>
+  <text x="35" y="85" font-size="33" font-weight="700" fill="#17324d" font-family="Arial, Helvetica, sans-serif">From historical signals to empirical response lag</text>
+
+  <path d="M 305 220 H 328 V 345 H 346" marker-end="url(#arrow)" fill="none" stroke="#7d8ca4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 305 427 H 328 V 345" fill="none" stroke="#7d8ca4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 580 345 H 616" marker-end="url(#arrow)" fill="none" stroke="#7d8ca4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 850 345 H 886" marker-end="url(#arrow)" fill="none" stroke="#7d8ca4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <rect x="35" y="130" width="270" height="180" rx="12" fill="#edf7fa" stroke="#bddde5" stroke-width="1.5" />
+  <rect x="35" y="130" width="6" height="180" rx="3" fill="#2c8797" />
+  <text x="55" y="165" font-size="24" font-weight="700" fill="#17324d" font-family="Arial, Helvetica, sans-serif">Daily dynamics</text>
+  <text x="55" y="197" font-size="21" fill="#42576d" font-family="Arial, Helvetica, sans-serif">Data through t − 1</text>
+  <path d="M 55 212 H 285" stroke="#bddde5" />
+  <text x="55" y="240" font-size="21" fill="#42576d" font-family="Arial, Helvetica, sans-serif">Seven lag spectra</text>
+  <text x="55" y="266" font-size="20" fill="#51667a" font-family="Arial, Helvetica, sans-serif">60–120 day windows</text>
+  <text x="55" y="292" font-size="20" fill="#51667a" font-family="Arial, Helvetica, sans-serif">Quality + AR1 features</text>
+
+  <rect x="35" y="350" width="270" height="155" rx="12" fill="#f1f0fa" stroke="#d5d0e9" stroke-width="1.5" />
+  <rect x="35" y="350" width="6" height="155" rx="3" fill="#8173b0" />
+  <text x="55" y="385" font-size="24" font-weight="700" fill="#17324d" font-family="Arial, Helvetica, sans-serif">Label history</text>
+  <text x="55" y="417" font-size="21" fill="#42576d" font-family="Arial, Helvetica, sans-serif">Frozen at cutoff</text>
+  <path d="M 55 432 H 285" stroke="#d5d0e9" />
+  <text x="55" y="461" font-size="21" fill="#42576d" font-family="Arial, Helvetica, sans-serif">Priors · recent labels</text>
+  <text x="55" y="489" font-size="21" fill="#42576d" font-family="Arial, Helvetica, sans-serif">Historical persistence</text>
+
+  <rect x="350" y="220" width="230" height="250" rx="12" fill="#ffffff" stroke="#c7d6e5" stroke-width="1.5" />
+  <text x="465" y="252" text-anchor="middle" font-size="24" font-weight="700" fill="#17324d" font-family="Arial, Helvetica, sans-serif">Candidate</text>
+  <text x="465" y="280" text-anchor="middle" font-size="24" font-weight="700" fill="#17324d" font-family="Arial, Helvetica, sans-serif">evidence</text>
+  <text x="465" y="321" text-anchor="middle" font-size="32" font-weight="700" fill="#287d8c" font-family="Arial, Helvetica, sans-serif">46 lags</text>
+  <text x="465" y="348" text-anchor="middle" font-size="21" fill="#42576d" font-family="Arial, Helvetica, sans-serif">0–45 days</text>
+  <g fill="#edf4fa" stroke="#d4e1ed">
+    <rect x="371" y="359" width="40" height="37" rx="6" />
+    <rect x="420" y="359" width="40" height="37" rx="6" />
+    <rect x="469" y="359" width="40" height="37" rx="6" />
+    <rect x="518" y="359" width="40" height="37" rx="6" />
+  </g>
+  <g font-size="22" fill="#35516c" text-anchor="middle">
+    <text x="391" y="385" font-family="Arial, Helvetica, sans-serif">0</text><text x="440" y="385" font-family="Arial, Helvetica, sans-serif">1</text><text x="489" y="385" font-family="Arial, Helvetica, sans-serif">…</text><text x="538" y="385" font-family="Arial, Helvetica, sans-serif">45</text>
+  </g>
+  <text x="465" y="430" text-anchor="middle" font-size="20" fill="#51667a" font-family="Arial, Helvetica, sans-serif">Dynamic–history</text>
+  <text x="465" y="455" text-anchor="middle" font-size="20" fill="#51667a" font-family="Arial, Helvetica, sans-serif">interactions</text>
+
+  <rect x="620" y="220" width="230" height="250" rx="12" fill="#ffffff" stroke="#c7d6e5" stroke-width="1.5" />
+  <text x="735" y="252" text-anchor="middle" font-size="24" font-weight="700" fill="#17324d" font-family="Arial, Helvetica, sans-serif">LightGBM</text>
+  <text x="735" y="280" text-anchor="middle" font-size="24" font-weight="700" fill="#17324d" font-family="Arial, Helvetica, sans-serif">ensemble</text>
+  <text x="735" y="321" text-anchor="middle" font-size="23" font-weight="700" fill="#287d8c" font-family="Arial, Helvetica, sans-serif">5 binary models</text>
+  <g fill="#c7e1e8" stroke="#79b1bd" stroke-width="1.5">
+    <circle cx="663" cy="348" r="12" /><circle cx="699" cy="348" r="12" /><circle cx="735" cy="348" r="12" /><circle cx="771" cy="348" r="12" /><circle cx="807" cy="348" r="12" />
+  </g>
+  <text x="735" y="398" text-anchor="middle" font-size="20" fill="#51667a" font-family="Arial, Helvetica, sans-serif">Normalize per query</text>
+  <text x="735" y="430" text-anchor="middle" font-size="21" fill="#42576d" font-family="Arial, Helvetica, sans-serif">Fixed-weight fusion</text>
+
+  <rect x="890" y="220" width="275" height="250" rx="12" fill="#eef7f2" stroke="#bedbcb" stroke-width="1.5" />
+  <text x="1027.5" y="252" text-anchor="middle" font-size="24" font-weight="700" fill="#17324d" font-family="Arial, Helvetica, sans-serif">Score-aware</text>
+  <text x="1027.5" y="280" text-anchor="middle" font-size="24" font-weight="700" fill="#17324d" font-family="Arial, Helvetica, sans-serif">decision</text>
+  <text x="1027.5" y="322" text-anchor="middle" font-size="21" fill="#42576d" font-family="Arial, Helvetica, sans-serif">Minimum expected</text>
+  <text x="1027.5" y="352" text-anchor="middle" font-size="21" fill="#42576d" font-family="Arial, Helvetica, sans-serif">proxy risk</text>
+  <text x="1027.5" y="375" text-anchor="middle" font-size="20" fill="#51667a" font-family="Arial, Helvetica, sans-serif">Short- and long-lag costs</text>
+  <rect x="908" y="401" width="239" height="48" rx="9" fill="#267958" />
+  <text x="1027.5" y="432" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff" font-family="Arial, Helvetica, sans-serif">Integer lag: 0–45 d</text>
+
+  <rect x="35" y="540" width="1130" height="47" rx="9" fill="#eaf0f6" />
+  <text x="600" y="571" text-anchor="middle" font-size="21" fill="#35516c" font-family="Arial, Helvetica, sans-serif">Time-forward validation · Unseen well groups · Reproducible inference</text>
+  <text x="600" y="617" text-anchor="middle" font-size="20" fill="#51667a" font-family="Arial, Helvetica, sans-serif">Empirical response lag; physical connectivity requires field interpretation.</text>
+</svg>

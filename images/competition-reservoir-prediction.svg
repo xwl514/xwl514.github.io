@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="700" viewBox="0 0 1320 700" role="img" aria-labelledby="title desc">
+  <title id="title">Reservoir parameter prediction from well logs</title>
+  <desc id="desc">Complete-well logging curves are represented by absolute responses, within-well background and multi-scale depth context. Complementary formula candidates, boosted and chained trees, and U-Net plus Transformer sequence models support separate fixed-code state and continuous-value tasks. Target-specific fusion and candidate selection produce porosity, permeability and water-saturation estimates aligned with the original depth rows. Evaluation holds out complete wells, and inference uses fixed model weights.</desc>
+  <metadata>Method summary redrawn from slides 7, 9, 12, 16–23 and 29 of the supplied reservoir parameter prediction technical presentation, November 2026. This is a conceptual workflow; no measured log curves or performance values are plotted.</metadata>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#60758b"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #21384d; }
+      .heading { font-size: 34px; font-weight: 700; }
+      .subheading { font-size: 23px; fill: #52677b; }
+      .cardtitle { font-size: 27px; font-weight: 700; }
+      .label { font-size: 25px; font-weight: 600; }
+      .decision { font-size: 22px; font-weight: 600; }
+      .detail { font-size: 22px; fill: #52677b; }
+      .small { font-size: 21px; fill: #52677b; }
+      .number { font-size: 21px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
+      .arrow { fill: none; stroke: #60758b; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1320" height="700" rx="22" fill="#ffffff"/>
+  <text x="40" y="57" class="heading">Reservoir parameter prediction</text>
+  <text x="40" y="97" class="subheading">Complete-well logs, complementary models and depth-aligned estimates</text>
+
+  <rect x="40" y="145" width="380" height="340" rx="18" fill="#f3f7fb" stroke="#d5e1ec" stroke-width="2"/>
+  <circle cx="77" cy="186" r="19" fill="#346c9b"/>
+  <text x="77" y="193" class="number">1</text>
+  <text x="109" y="195" class="cardtitle">Well-log features</text>
+  <text x="66" y="248" class="label">Raw logging curves</text>
+  <text x="66" y="280" class="detail">Keep depth and row mapping</text>
+  <line x1="66" y1="302" x2="394" y2="302" stroke="#d5e1ec" stroke-width="2"/>
+  <circle cx="76" cy="332" r="5" fill="#346c9b"/>
+  <text x="93" y="340" class="label">Absolute responses</text>
+  <circle cx="76" cy="382" r="5" fill="#346c9b"/>
+  <text x="93" y="390" class="label">Within-well context</text>
+  <circle cx="76" cy="432" r="5" fill="#346c9b"/>
+  <text x="93" y="440" class="label">Multi-scale context</text>
+
+  <path d="M 427 315 H 461" class="arrow"/>
+
+  <rect x="470" y="145" width="380" height="340" rx="18" fill="#f0f8f6" stroke="#cfe2dd" stroke-width="2"/>
+  <circle cx="507" cy="186" r="19" fill="#287e6c"/>
+  <text x="507" y="193" class="number">2</text>
+  <text x="539" y="195" class="cardtitle">Model ensemble</text>
+  <rect x="495" y="222" width="330" height="70" rx="10" fill="#ffffff" stroke="#cfe2dd"/>
+  <text x="514" y="251" class="label">Formula candidates</text>
+  <text x="514" y="277" class="small">Curve-based relationships</text>
+  <rect x="495" y="306" width="330" height="70" rx="10" fill="#ffffff" stroke="#cfe2dd"/>
+  <text x="514" y="335" class="label">Tree models</text>
+  <text x="514" y="361" class="small">Boosting + parameter links</text>
+  <rect x="495" y="390" width="330" height="70" rx="10" fill="#ffffff" stroke="#cfe2dd"/>
+  <text x="514" y="419" class="label">U-Net + Transformer</text>
+  <text x="514" y="445" class="small">Local + long-range context</text>
+
+  <path d="M 857 315 H 891" class="arrow"/>
+
+  <rect x="900" y="145" width="380" height="340" rx="18" fill="#fff7ee" stroke="#ead8c4" stroke-width="2"/>
+  <circle cx="937" cy="186" r="19" fill="#aa6c2d"/>
+  <text x="937" y="193" class="number">3</text>
+  <text x="969" y="195" class="cardtitle">Target estimates</text>
+  <rect x="925" y="233" width="153" height="90" rx="10" fill="#ffffff" stroke="#ead8c4"/>
+  <text x="1001.5" y="268" text-anchor="middle" class="decision">Fixed-code</text>
+  <text x="1001.5" y="299" text-anchor="middle" class="decision">state</text>
+  <rect x="1094" y="233" width="161" height="90" rx="10" fill="#ffffff" stroke="#ead8c4"/>
+  <text x="1174.5" y="268" text-anchor="middle" class="decision">Continuous</text>
+  <text x="1174.5" y="299" text-anchor="middle" class="decision">value</text>
+  <path d="M 1002 332 V 348 H 1090 M 1175 332 V 348 H 1090 V 369" class="arrow"/>
+  <text x="1090" y="406" text-anchor="middle" class="label">Target-specific fusion</text>
+  <text x="1090" y="440" text-anchor="middle" class="detail">and candidate selection</text>
+
+  <path d="M 1090 492 V 523" class="arrow"/>
+  <rect x="40" y="532" width="1240" height="82" rx="14" fill="#edf3f9" stroke="#d5e1ec" stroke-width="2"/>
+  <text x="66" y="582" class="label">Depth-aligned output</text>
+  <line x1="386" y1="551" x2="386" y2="596" stroke="#c7d6e4" stroke-width="2"/>
+  <text x="429" y="582" class="label">Porosity</text>
+  <text x="674" y="582" class="label">Permeability</text>
+  <text x="987" y="582" class="label">Water saturation</text>
+
+  <circle cx="51" cy="660" r="5" fill="#346c9b"/>
+  <text x="68" y="668" class="small">Whole-well validation</text>
+  <circle cx="456" cy="660" r="5" fill="#287e6c"/>
+  <text x="473" y="668" class="small">Fixed-weight inference</text>
+  <circle cx="896" cy="660" r="5" fill="#aa6c2d"/>
+  <text x="913" y="668" class="small">Original-row traceability</text>
+</svg>
