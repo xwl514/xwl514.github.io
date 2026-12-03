@@ -62,7 +62,7 @@ My research field is Process System Engineering(PSE) <a href='#-pub'><img src="h
 - “RONG” Scholarship, Tsinghua University Big Data Research Center (2025)
 - Second Prize for Excellent Paper (Chinese Annual Conference of Process System Engineering 2024, CPSE2024)
 - Tsinghua University Outstanding Undergraduate Thesis (Top 5 out of all department graduates, 2023)
-- Tsinghua University Academic Excellence Scholarship (2020–2021 and 2021–2022)
+- Tsinghua University Academic Excellence Scholarship (2021 and 2022)
 
 <span class='anchor' id='-competitions'></span>
 
